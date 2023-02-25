@@ -37,7 +37,6 @@ nano docker-compose.yml
 
 Set the contents of the file to this, making sure to change the password to whatever you set earlier.
 ```yaml
----
 version: "2.1"
 services:
   clairedata-db:
@@ -52,6 +51,10 @@ services:
       POSTGRES_PASSWORD: examplePassword
     volumes:
       - clairedb-data:/var/lib/postgresql/data
+
+volumes:
+  clairedb-data:
+
 ```
 
 Finally run
