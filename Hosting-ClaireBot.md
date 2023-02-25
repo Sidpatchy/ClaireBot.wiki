@@ -1,6 +1,42 @@
+https://github.com/Sidpatchy/ClaireBot/wiki/Hosting-ClaireBot
+
 ClaireBot is hosted for free by me, and will remain that way for the foreseeable future. However, you may wish to host your own instance of her. Doing so is relatively easy, you will just need to have some basic sysadmin skills.
 
 The following sections are written in the order that makes things as simple as possible. I recommend following it.
+
+# Setting up Postgres
+The following will demonstrate how to do this using Docker, if you aren't comfortable with that, you may find other resources.
+
+Create and edit a file called `docker-compose.yml`
+```bash
+nano docker-compose.yml
+```
+
+Set the contents of the file to this, make sure you set a secure password (AND REMEMBER IT), you'll need it later.
+```yaml
+version: "2.1"
+services:
+  clairedata-db:
+    container_name: clairedata-db
+    image: postgres
+    restart: unless-stopped
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_DB: clairedb
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: examplePassword
+    volumes:
+      - clairedb-data:/var/lib/postgresql/data
+
+volumes:
+  clairedb-data:
+```
+
+Finally run
+```bash
+docker-compose up -d
+```
 
 # Setting up ClaireData
 
@@ -10,7 +46,7 @@ git clone https://github.com/Sidpatchy/ClaireData.git
 cd ClaireData/
 ```
 
-Next, you'll need to edit the password in the `application.yml` file. Be sure to change it to something secure!
+Next, you'll need to edit the password in the `application.yml` file. Be sure to change it to something secure! This is the password you set for Postgres.
 ```bash
 nano src/main/resources/application.yml
 ```
@@ -26,41 +62,6 @@ Finally, we'll need to build ClaireData. Do not worry about any tests failing.
 ```
 
 Assuming no errors, you will find a built version of ClaireData in `build/libs/`. Make sure you <u><b>do not</b></u> choose the file that ends with `-plain.jar`, if you're in doubt, choose the bigger file.
-
-# Setting up Postgres
-The following will demonstrate how to do this using Docker, if you aren't comfortable with that, you may find other resources.
-
-Create and edit a file called `docker-compose.yml`
-```bash
-nano docker-compose.yml
-```
-
-Set the contents of the file to this, making sure to change the password to whatever you set earlier.
-```yaml
-version: "2.1"
-services:
-  clairedata-db:
-    container_name: clairedata-db
-    image: postgres
-    restart: unless-stopped
-    ports:
-      - "5432:5432"
-    environment:
-      POSTGRES_DB:
-      POSTGRES_USER: postgres
-      POSTGRES_PASSWORD: examplePassword
-    volumes:
-      - clairedb-data:/var/lib/postgresql/data
-
-volumes:
-  clairedb-data:
-
-```
-
-Finally run
-```bash
-docker-compose up -d
-```
 
 # Setting up ClaireBot
 
