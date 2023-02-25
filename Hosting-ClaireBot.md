@@ -17,7 +17,7 @@ nano src/main/resources/application.yml
 
 Then, you'll need to edit the password in the `SecurityConfiguration.java` file. Again, change it to something secure!
 ```bash
-nano src/main/resources/application.yml
+nano src/main/java/com/sidpatchy/ClaireData/SecurityConfiguration.java
 ```
 
 Finally, we'll need to build ClaireData.
