@@ -20,7 +20,7 @@ Then, you'll need to edit the password in the `SecurityConfiguration.java` file.
 nano src/main/java/com/sidpatchy/ClaireData/SecurityConfiguration.java
 ```
 
-Finally, we'll need to build ClaireData.
+Finally, we'll need to build ClaireData. Do not worry about any tests failing.
 ```bash
 ./gradlew build
 ```
