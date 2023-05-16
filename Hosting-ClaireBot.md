@@ -2,6 +2,8 @@ https://github.com/Sidpatchy/ClaireBot/wiki/Hosting-ClaireBot
 
 ClaireBot is hosted for free by me, and will remain that way for the foreseeable future. However, you may wish to host your own instance of her. Doing so is relatively easy, you will just need to have some basic sysadmin skills.
 
+As of ClaireBot v3.0.0-alpha.5, ClaireBot **REQUIRES** Java 17. ClaireData is built and tested against Java 17, however, Java 8 and 11 *should* still work.
+
 The following sections are written in the order that makes things as simple as possible. I recommend following it.
 
 # Setting up Postgres
