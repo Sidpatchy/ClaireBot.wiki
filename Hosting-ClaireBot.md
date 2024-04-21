@@ -111,6 +111,35 @@ apiUser: clairedata
 apiPassword: examplePassword
 ```
 
+As of ClaireBot 3.3.0, you will need to fill out the Zerfas section of the config, otherwise the bot will error when starting, and every time a message is sent in a server it is a member of. You will need to create a Zerfas emoji in a server that YOU own, and copy the server and emoji ID to the config file.
+```yaml
+# ------------------- ZERFAS -------------------  
+# https://en.wikipedia.org/wiki/Zerfas_(band)  
+#  
+# You will need to create a Zerfas emoji in a server YOU own, and copy the server and emoji ID here.  
+# An emoji is provided here: https://github.com/Sidpatchy/ClaireBot/tree/main/img  
+#  
+# You can realistically modify this to work for anything you want. Just change the triggers under 'zerfas'  
+  
+# List of things to react to with the Zerfas emote  
+zerfas:  
+  - "YOU NEVER WIN"  
+  - "THE SWEETEST PART"  
+  - "I DON'T UNDERSTAND"  
+  - "I NEED IT HIGHER"  
+  - "STONEY WELLITZ"  
+  - "HOPE"  
+  - "FOOL'S PARADE"  
+  - "THE PIPER"  
+  - "CERTAIN KIND OF LADY"  
+  - "SHAKE UP YOUR MIND"  
+  - "ZERFAS"  
+  - "GOOD MUSIC"  
+  
+zerfas_emoji_server_id:  
+zerfas_emoji_id:
+```
+
 Additionally, ClaireBot supports sharding, **if you're in doubt, don't touch this.**
 
 Just change the current shard, and total shards accordingly.
@@ -125,7 +154,6 @@ current_shard: 0
 # The total number of shards.  
 total_shards: 1
 ```
-
 # Putting it all together
 
 Now that we have ClaireBot and ClaireData setup, we should be able to start everything.
