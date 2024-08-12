@@ -67,9 +67,9 @@ Assuming no errors, you will find a built version of ClaireData in `build/libs/`
 
 # Setting up ClaireBot
 
-Start by downloading the latest build of ClaireBot. Note that the link may have changed, if you get an error, [check to see if it has changed.](https://ci.sidpatchy.com/view/Discord%20Bots/job/ClaireBot/lastStableBuild/) 
+Start by downloading the latest build of ClaireBot. Note that the link below is likely to be out of date, always [check to see if it has changed.](https://ci.sidpatchy.com/buildConfiguration/ClaireBot_Build?branch=%3Cdefault%3E&buildTypeTab=overview&mode=builds) 
 ```bash
-wget https://ci.sidpatchy.com/view/Discord%20Bots/job/ClaireBot/lastStableBuild/artifact/build/libs/ClaireBot-3.0-all.jar
+wget https://ci.sidpatchy.com/repository/download/ClaireBot_Build/102:id/build/libs/ClaireBot-3.3.0-all.jar
 ```
 
 Next, you'll need to run the bot once, the command should be along the lines of:
