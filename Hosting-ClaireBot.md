@@ -1,3 +1,10 @@
+# NOTICE
+This wiki page is in the process of being replaced with https://docs.clairebot.net/
+
+The currently recommended method for hosting ClaireBot is to use the docker image provided here: https://github.com/Sidpatchy/ClaireBot-Docker
+
+---
+
 https://github.com/Sidpatchy/ClaireBot/wiki/Hosting-ClaireBot
 
 ClaireBot is hosted for free by me, and will remain that way for the foreseeable future. However, you may wish to host your own instance of her. Doing so is relatively easy, you will just need to have some basic sysadmin skills.
